@@ -1,0 +1,1 @@
+- Add a new entry to **antares.json** with the key **firebaseConfig** and the values provided by the Firebase wizard
